@@ -18,6 +18,8 @@ Designed as a low-level memory backend for high-level language bindings.
 
 ## Usage
 
+Header-only. `#include "direct.hpp"` is enough.
+
 ```cpp
 #include <iostream>
 #include "direct.hpp"
@@ -61,4 +63,4 @@ int main() {
 
 ## License
 
-MIT 2.0
+MIT License
